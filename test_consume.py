@@ -34,7 +34,7 @@ class ConsumeTest(unittest.TestCase):
                 self.assertIsNotNone(batch)
                 assert batch is not None
                 records += len(batch.records)
-                session.ack(batch.batch_id)
+                session.ack(batch)
             session.leave()
         finally:
             session.close()

@@ -24,39 +24,43 @@ _sym_db = _symbol_database.Default()
 
 
 
-DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(b'\n\ndata.proto\x12\x0f\x64iavasi.data.v1\"\x9b\x04\n\x08\x45nvelope\x12\x0f\n\x07version\x18\x01 \x01(\r\x12\'\n\x05hello\x18\x02 \x01(\x0b\x32\x16.diavasi.data.v1.HelloH\x00\x12.\n\thello_ack\x18\x03 \x01(\x0b\x32\x19.diavasi.data.v1.HelloAckH\x00\x12\x30\n\njoin_group\x18\x04 \x01(\x0b\x32\x1a.diavasi.data.v1.JoinGroupH\x00\x12)\n\x06joined\x18\x05 \x01(\x0b\x32\x17.diavasi.data.v1.JoinedH\x00\x12\x34\n\x0crecord_batch\x18\x06 \x01(\x0b\x32\x1c.diavasi.data.v1.RecordBatchH\x00\x12#\n\x03\x61\x63k\x18\x07 \x01(\x0b\x32\x14.diavasi.data.v1.AckH\x00\x12%\n\x04nack\x18\x08 \x01(\x0b\x32\x15.diavasi.data.v1.NackH\x00\x12/\n\theartbeat\x18\t \x01(\x0b\x32\x1a.diavasi.data.v1.HeartbeatH\x00\x12\x34\n\x0c\x66low_control\x18\n \x01(\x0b\x32\x1c.diavasi.data.v1.FlowControlH\x00\x12.\n\x05\x65rror\x18\x0b \x01(\x0b\x32\x1d.diavasi.data.v1.ErrorMessageH\x00\x12\'\n\x05leave\x18\x0c \x01(\x0b\x32\x16.diavasi.data.v1.LeaveH\x00\x42\x06\n\x04\x62ody\"!\n\x05Hello\x12\x18\n\x10protocol_version\x18\x01 \x01(\r\"$\n\x08HelloAck\x12\x18\n\x10protocol_version\x18\x01 \x01(\r\"2\n\tJoinGroup\x12\x10\n\x08group_id\x18\x01 \x01(\t\x12\x13\n\x0b\x63onsumer_id\x18\x02 \x01(\t\"/\n\x06Joined\x12\x10\n\x08group_id\x18\x01 \x01(\t\x12\x13\n\x0b\x63onsumer_id\x18\x02 \x01(\t\",\n\x06Record\x12\x11\n\trecord_id\x18\x01 \x01(\x04\x12\x0f\n\x07payload\x18\x02 \x01(\x0c\"I\n\x0bRecordBatch\x12\x10\n\x08\x62\x61tch_id\x18\x01 \x01(\x04\x12(\n\x07records\x18\x02 \x03(\x0b\x32\x17.diavasi.data.v1.Record\"\x17\n\x03\x41\x63k\x12\x10\n\x08\x62\x61tch_id\x18\x01 \x01(\x04\"\x18\n\x04Nack\x12\x10\n\x08\x62\x61tch_id\x18\x01 \x01(\x04\"\x0b\n\tHeartbeat\"$\n\x0b\x46lowControl\x12\x15\n\rmax_in_flight\x18\x01 \x01(\r\"-\n\x0c\x45rrorMessage\x12\x0c\n\x04\x63ode\x18\x01 \x01(\r\x12\x0f\n\x07message\x18\x02 \x01(\t\"\x07\n\x05Leave2P\n\tDataPlane\x12\x43\n\x07\x43onsume\x12\x19.diavasi.data.v1.Envelope\x1a\x19.diavasi.data.v1.Envelope(\x01\x30\x01\x62\x06proto3')
+DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(b'\n\ndata.proto\x12\x0f\x64iavasi.data.v1\"\xc4\x04\n\x08\x45nvelope\x12\x0f\n\x07version\x18\x01 \x01(\r\x12\'\n\x05hello\x18\x02 \x01(\x0b\x32\x16.diavasi.data.v1.HelloH\x00\x12.\n\thello_ack\x18\x03 \x01(\x0b\x32\x19.diavasi.data.v1.HelloAckH\x00\x12\x30\n\njoin_group\x18\x04 \x01(\x0b\x32\x1a.diavasi.data.v1.JoinGroupH\x00\x12)\n\x06joined\x18\x05 \x01(\x0b\x32\x17.diavasi.data.v1.JoinedH\x00\x12\x34\n\x0crecord_batch\x18\x06 \x01(\x0b\x32\x1c.diavasi.data.v1.RecordBatchH\x00\x12#\n\x03\x61\x63k\x18\x07 \x01(\x0b\x32\x14.diavasi.data.v1.AckH\x00\x12%\n\x04nack\x18\x08 \x01(\x0b\x32\x15.diavasi.data.v1.NackH\x00\x12/\n\theartbeat\x18\t \x01(\x0b\x32\x1a.diavasi.data.v1.HeartbeatH\x00\x12\x34\n\x0c\x66low_control\x18\n \x01(\x0b\x32\x1c.diavasi.data.v1.FlowControlH\x00\x12.\n\x05\x65rror\x18\x0b \x01(\x0b\x32\x1d.diavasi.data.v1.ErrorMessageH\x00\x12\'\n\x05leave\x18\x0c \x01(\x0b\x32\x16.diavasi.data.v1.LeaveH\x00\x12\'\n\x05renew\x18\r \x01(\x0b\x32\x16.diavasi.data.v1.RenewH\x00\x42\x06\n\x04\x62ody\"!\n\x05Hello\x12\x18\n\x10protocol_version\x18\x01 \x01(\r\"$\n\x08HelloAck\x12\x18\n\x10protocol_version\x18\x01 \x01(\r\"2\n\tJoinGroup\x12\x10\n\x08group_id\x18\x01 \x01(\t\x12\x13\n\x0b\x63onsumer_id\x18\x02 \x01(\t\"/\n\x06Joined\x12\x10\n\x08group_id\x18\x01 \x01(\t\x12\x13\n\x0b\x63onsumer_id\x18\x02 \x01(\t\",\n\x06Record\x12\x11\n\trecord_id\x18\x01 \x01(\x04\x12\x0f\n\x07payload\x18\x02 \x01(\x0c\"}\n\x0bRecordBatch\x12\x10\n\x08\x62\x61tch_id\x18\x01 \x01(\x04\x12(\n\x07records\x18\x02 \x03(\x0b\x32\x17.diavasi.data.v1.Record\x12\x12\n\nattempt_id\x18\x03 \x01(\x04\x12\x1e\n\x16lease_deadline_unix_ms\x18\x04 \x01(\x04\"+\n\x03\x41\x63k\x12\x10\n\x08\x62\x61tch_id\x18\x01 \x01(\x04\x12\x12\n\nattempt_id\x18\x02 \x01(\x04\"\x8f\x01\n\x04Nack\x12\x10\n\x08\x62\x61tch_id\x18\x01 \x01(\x04\x12\x12\n\nattempt_id\x18\x02 \x01(\x04\x12\x0e\n\x06poison\x18\x03 \x01(\x08\x12\x0e\n\x06reason\x18\x04 \x01(\t\x12)\n\x05\x63lass\x18\x05 \x01(\x0e\x32\x1a.diavasi.data.v1.NackClass\x12\x16\n\x0eretry_after_ms\x18\x06 \x01(\x04\"-\n\x05Renew\x12\x10\n\x08\x62\x61tch_id\x18\x01 \x01(\x04\x12\x12\n\nattempt_id\x18\x02 \x01(\x04\"\x0b\n\tHeartbeat\"$\n\x0b\x46lowControl\x12\x15\n\rmax_in_flight\x18\x01 \x01(\r\"-\n\x0c\x45rrorMessage\x12\x0c\n\x04\x63ode\x18\x01 \x01(\r\x12\x0f\n\x07message\x18\x02 \x01(\t\"\x07\n\x05Leave*t\n\tNackClass\x12\x1a\n\x16NACK_CLASS_UNSPECIFIED\x10\x00\x12\x18\n\x14NACK_CLASS_RETRYABLE\x10\x01\x12\x15\n\x11NACK_CLASS_POISON\x10\x02\x12\x1a\n\x16NACK_CLASS_RETRY_AFTER\x10\x03\x32P\n\tDataPlane\x12\x43\n\x07\x43onsume\x12\x19.diavasi.data.v1.Envelope\x1a\x19.diavasi.data.v1.Envelope(\x01\x30\x01\x62\x06proto3')
 
 _globals = globals()
 _builder.BuildMessageAndEnumDescriptors(DESCRIPTOR, _globals)
 _builder.BuildTopDescriptorsAndMessages(DESCRIPTOR, 'data_pb2', _globals)
 if not _descriptor._USE_C_DESCRIPTORS:
   DESCRIPTOR._loaded_options = None
+  _globals['_NACKCLASS']._serialized_start=1306
+  _globals['_NACKCLASS']._serialized_end=1422
   _globals['_ENVELOPE']._serialized_start=32
-  _globals['_ENVELOPE']._serialized_end=571
-  _globals['_HELLO']._serialized_start=573
-  _globals['_HELLO']._serialized_end=606
-  _globals['_HELLOACK']._serialized_start=608
-  _globals['_HELLOACK']._serialized_end=644
-  _globals['_JOINGROUP']._serialized_start=646
-  _globals['_JOINGROUP']._serialized_end=696
-  _globals['_JOINED']._serialized_start=698
-  _globals['_JOINED']._serialized_end=745
-  _globals['_RECORD']._serialized_start=747
-  _globals['_RECORD']._serialized_end=791
-  _globals['_RECORDBATCH']._serialized_start=793
-  _globals['_RECORDBATCH']._serialized_end=866
-  _globals['_ACK']._serialized_start=868
-  _globals['_ACK']._serialized_end=891
-  _globals['_NACK']._serialized_start=893
-  _globals['_NACK']._serialized_end=917
-  _globals['_HEARTBEAT']._serialized_start=919
-  _globals['_HEARTBEAT']._serialized_end=930
-  _globals['_FLOWCONTROL']._serialized_start=932
-  _globals['_FLOWCONTROL']._serialized_end=968
-  _globals['_ERRORMESSAGE']._serialized_start=970
-  _globals['_ERRORMESSAGE']._serialized_end=1015
-  _globals['_LEAVE']._serialized_start=1017
-  _globals['_LEAVE']._serialized_end=1024
-  _globals['_DATAPLANE']._serialized_start=1026
-  _globals['_DATAPLANE']._serialized_end=1106
+  _globals['_ENVELOPE']._serialized_end=612
+  _globals['_HELLO']._serialized_start=614
+  _globals['_HELLO']._serialized_end=647
+  _globals['_HELLOACK']._serialized_start=649
+  _globals['_HELLOACK']._serialized_end=685
+  _globals['_JOINGROUP']._serialized_start=687
+  _globals['_JOINGROUP']._serialized_end=737
+  _globals['_JOINED']._serialized_start=739
+  _globals['_JOINED']._serialized_end=786
+  _globals['_RECORD']._serialized_start=788
+  _globals['_RECORD']._serialized_end=832
+  _globals['_RECORDBATCH']._serialized_start=834
+  _globals['_RECORDBATCH']._serialized_end=959
+  _globals['_ACK']._serialized_start=961
+  _globals['_ACK']._serialized_end=1004
+  _globals['_NACK']._serialized_start=1007
+  _globals['_NACK']._serialized_end=1150
+  _globals['_RENEW']._serialized_start=1152
+  _globals['_RENEW']._serialized_end=1197
+  _globals['_HEARTBEAT']._serialized_start=1199
+  _globals['_HEARTBEAT']._serialized_end=1210
+  _globals['_FLOWCONTROL']._serialized_start=1212
+  _globals['_FLOWCONTROL']._serialized_end=1248
+  _globals['_ERRORMESSAGE']._serialized_start=1250
+  _globals['_ERRORMESSAGE']._serialized_end=1295
+  _globals['_LEAVE']._serialized_start=1297
+  _globals['_LEAVE']._serialized_end=1304
+  _globals['_DATAPLANE']._serialized_start=1424
+  _globals['_DATAPLANE']._serialized_end=1504
 # @@protoc_insertion_point(module_scope)
