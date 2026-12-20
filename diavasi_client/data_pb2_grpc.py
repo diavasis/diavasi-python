@@ -3,10 +3,7 @@
 import grpc
 import warnings
 
-try:
-    from . import data_pb2 as data__pb2
-except ImportError:
-    import data_pb2 as data__pb2
+from . import data_pb2 as data__pb2
 
 GRPC_GENERATED_VERSION = '1.84.0'
 GRPC_VERSION = grpc.__version__
@@ -29,7 +26,8 @@ if _version_not_supported:
 
 
 class DataPlaneStub:
-    """Production data plane. Distinct from the Stage 0 bench package.
+    """The data plane: one bidirectional stream per consumer. ADR 0007 describes
+    the session; the numbered error codes are in `ErrorMessage`.
     """
 
     def __init__(self, channel):
@@ -46,11 +44,14 @@ class DataPlaneStub:
 
 
 class DataPlaneServicer:
-    """Production data plane. Distinct from the Stage 0 bench package.
+    """The data plane: one bidirectional stream per consumer. ADR 0007 describes
+    the session; the numbered error codes are in `ErrorMessage`.
     """
 
     def Consume(self, request_iterator, context):
-        """Missing associated documentation comment in .proto file."""
+        """Hello, JoinGroup, then batches from the server and acks from the client
+        until either side leaves. Needs `authorization: Bearer <token>`.
+        """
         context.set_code(grpc.StatusCode.UNIMPLEMENTED)
         context.set_details('Method not implemented!')
         raise NotImplementedError('Method not implemented!')
@@ -72,7 +73,8 @@ def add_DataPlaneServicer_to_server(servicer, server):
 
  # This class is part of an EXPERIMENTAL API.
 class DataPlane:
-    """Production data plane. Distinct from the Stage 0 bench package.
+    """The data plane: one bidirectional stream per consumer. ADR 0007 describes
+    the session; the numbered error codes are in `ErrorMessage`.
     """
 
     @staticmethod
